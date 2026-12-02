@@ -1,25 +1,37 @@
-# Instituciones educativas
-Aplicación web personal desarrollada para centralizar y organizar información académica de diferentes instituciones educativas.
-El proyecto busca facilitar la consulta de información relacionada con los estudios, permitiendo mantener en un solo lugar datos de las instituciones, 
-horarios, clases y logros académicos.
+# Institutos Educativos
+**Portal académico personal** desarrollado para centralizar el acceso a diferentes instituciones educativas y organizar información relacionada con mi trayectoria de formación.
+La aplicación reúne enlaces a los distintos sistemas educativos que utilizo, permitiéndome acceder desde un mismo lugar a información académica, horarios, clases y logros.
 
-## Objetivo
-Crear una herramienta que facilite la organización y el seguimiento de mi trayectoria académica, reuniendo información de las diferentes 
-instituciones en las que he estudiado o estoy cursando formación.
+## Instituciones integradas
+Actualmente, el portal contiene accesos a:
+- Universidad Cooperativa de Colombia (UCC).
+- Compuestudio.
+- Estud-IA.
+- SMART Academy.
+- Sapiencia.
+- SENA.
 
-## Funcionalidades principales
-- **Instituciones educativas:** organización de información de los centros de formación.
-- **Horarios:** consulta de horarios de clases y actividades académicas.
-- **Clases:** acceso a información relacionada con las asignaturas y actividades formativas.
-- **Logros académicos:** registro y consulta de avances y logros obtenidos.
-- **Información académica:** centralización de datos relevantes para el seguimiento de los estudios.
+## Características
+- **Portal centralizado:** reúne diferentes instituciones educativas en una misma interfaz.
+- **Acceso independiente:** permite ingresar a la sección correspondiente a cada institución.
+- **Información académica:** facilita la consulta de contenidos relacionados con los procesos de formación.
+- **Fecha y hora:** muestra la fecha actual y un reloj actualizado automáticamente.
+- **Organización personal:** sirve como punto de referencia para consultar información de mi trayectoria académica.
+
+## Tecnologías utilizadas
+- HTML5
+- CSS3
+- JavaScript
+
+## Estructura del proyecto
+- CSS/: hojas de estilo de la aplicación.
+- IMG/: imágenes y logotipos de las instituciones.
+- JavaScript/: funcionalidades e interacción de la página.
+- Sistemas_Educativos/: secciones correspondientes a las diferentes instituciones.
+- index.html: página principal del portal académico.
 
 ## Propósito
-Desarrollar una herramienta personal que simplifique la gestión de la información académica y permita consultar fácilmente los datos importantes de cada 
-institución.
-
-## Estado del proyecto
-La documentación y las funcionalidades pueden evolucionar conforme se incorporen nuevas instituciones y necesidades académicas.
+Desarrollar una herramienta personal que permita centralizar y organizar la información de las instituciones educativas en las que he estudiado o estoy realizando formación, facilitando el seguimiento de mis actividades y avances académicos.
 
 ## Autor
 **KnowerTec**
