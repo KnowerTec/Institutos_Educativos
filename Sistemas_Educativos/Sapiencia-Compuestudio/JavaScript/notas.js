@@ -231,9 +231,17 @@ const materias = {
             {
                 unidad: 1,
                 desempenos: [
-                    {nombre: "Conocimiento", porcentaje: 16, nota: 0},
-                    {nombre: "Desempeño", porcentaje: 16, nota: 0},
-                    {nombre: "Producto", porcentaje: 17, nota: 0}
+                    {nombre: "Conocimiento", porcentaje: 16, nota: 4.2},
+                    {nombre: "Desempeño", porcentaje: 16, nota: 4.5},
+                    {nombre: "Producto", porcentaje: 17, nota: 4.2}
+                ]
+            },
+            {
+                unidad: 2,
+                desempenos: [
+                    {nombre: "Conocimiento", porcentaje: 17, nota: 4.5},
+                    {nombre: "Desempeño", porcentaje: 17, nota: 4.2},
+                    {nombre: "Producto", porcentaje: 17, nota: 4.5}
                 ]
             }
         ]
