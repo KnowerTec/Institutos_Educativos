@@ -205,22 +205,54 @@ const materias = {
             {
                 unidad: 1,
                 desempenos: [
-                    {nombre: "Conocimiento", porcentaje: 16, nota: 0},
-                    {nombre: "Desempeño", porcentaje: 16, nota: 0},
-                    {nombre: "Producto", porcentaje: 17, nota: 0}
+                    {nombre: "Conocimiento", porcentaje: 11, nota: 4.5},
+                    {nombre: "Desempeño", porcentaje: 11, nota: 4.5},
+                    {nombre: "Producto", porcentaje: 11, nota: 4.5}
+                ]
+            },
+            {
+                unidad: 2,
+                desempenos: [
+                    {nombre: "Conocimiento", porcentaje: 11, nota: 4.5},
+                    {nombre: "Desempeño", porcentaje: 11, nota: 4.0},
+                    {nombre: "Producto", porcentaje: 11, nota: 4.0}
+                ]
+            },
+            {
+                unidad: 3,
+                desempenos: [
+                    {nombre: "Conocimiento", porcentaje: 11, nota: 4.0},
+                    {nombre: "Desempeño", porcentaje: 11, nota: 4.5},
+                    {nombre: "Producto", porcentaje: 12, nota: 4.5}
                 ]
             }
         ]
     },
     E: {
-        nombre: "Etica",
+        nombre: "Ética",
         unidades: [
             {
                 unidad: 1,
                 desempenos: [
-                    {nombre: "Conocimiento", porcentaje: 16, nota: 0},
-                    {nombre: "Desempeño", porcentaje: 16, nota: 0},
-                    {nombre: "Producto", porcentaje: 17, nota: 0}
+                    {nombre: "Conocimiento", porcentaje: 11, nota: 0},
+                    {nombre: "Desempeño", porcentaje: 11, nota: 0},
+                    {nombre: "Producto", porcentaje: 11, nota: 0}
+                ]
+            },
+            {
+                unidad: 2,
+                desempenos: [
+                    {nombre: "Conocimiento", porcentaje: 11, nota: 0},
+                    {nombre: "Desempeño", porcentaje: 11, nota: 0},
+                    {nombre: "Producto", porcentaje: 11, nota: 0}
+                ]
+            },
+            {
+                unidad: 3,
+                desempenos: [
+                    {nombre: "Conocimiento", porcentaje: 11, nota: 0},
+                    {nombre: "Desempeño", porcentaje: 11, nota: 0},
+                    {nombre: "Producto", porcentaje: 12, nota: 0}
                 ]
             }
         ]
